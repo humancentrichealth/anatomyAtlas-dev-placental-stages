@@ -1,0 +1,1794 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "DEV-PLACENTAL-STAGES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2",
+  "producer": "w67-p5-placental-stages-t1-t3",
+  "candidateRun": "canonical",
+  "geometryAttempt": "attempt-b",
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.hmc",
+    "sha256": "edb8c122e4629884b0a36db44fa450672355a085326abfed10d8fdcaa56bacb4",
+    "bytes": 15850543
+  },
+  "candidateMember": "outputs/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.10d",
+  "reopenMatch": true,
+  "primaryStage": "GA18",
+  "meshTriangleCount": 23904,
+  "sections": {
+    "midsagittal-cord-insertion-oblique": {
+      "roster": "midsagittal-cord-insertion",
+      "scope": "sac",
+      "plane": [
+        0.7808688094430303,
+        0.6246950475544243,
+        0.0,
+        -0.047632997376024847
+      ],
+      "registration": {
+        "sac": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.008473129988276236,
+            "axes": [
+              1,
+              2
+            ],
+            "boundsM": [
+              [
+                0.01247149,
+                -0.03207899
+              ],
+              [
+                0.10597708,
+                0.05906334
+              ]
+            ],
+            "vertices": 166
+          }
+        ],
+        "maternal": [],
+        "vessels": []
+      },
+      "angleDegrees": 38.659808254090095,
+      "offsetM": 0.047632997376024847,
+      "label": "Midsagittal cord insertion, oblique sac section",
+      "reason": "The exact mid-sagittal plane intersects distinct amniotic and maternal regions. The measured oblique plane isolates the amniotic compartment, with the exact mixed-wall dissection retained for the insertion relationship.",
+      "pass": true,
+      "wallTriangles": 9490,
+      "lumenTriangles": 8686,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#chorionic-amniotic-sac-lumen"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sac-section-source.10d",
+        "sha256": "b765540809c780250bc8155e7d57b9a01e288eb3987423ac4c9152407d02c70a",
+        "bytes": 526272
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/midsagittal-cord-insertion-oblique.json",
+        "sha256": "91cc7712e2fe277f6152672550f369bc59428996072172d09544af5572a87faf",
+        "bytes": 1374
+      }
+    },
+    "coronal-chorion-decidua-basalis-posterior": {
+      "roster": "coronal-chorion-decidua-basalis",
+      "scope": "maternal",
+      "plane": [
+        0,
+        0,
+        1,
+        0.057
+      ],
+      "registration": {
+        "sac": [],
+        "maternal": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0016855748604332002,
+            "axes": [
+              0,
+              1
+            ],
+            "boundsM": [
+              [
+                -0.06237095,
+                -0.03056097
+              ],
+              [
+                0.04305161,
+                -0.00974283
+              ]
+            ],
+            "vertices": 108
+          }
+        ],
+        "vessels": []
+      },
+      "angleDegrees": 0.0,
+      "offsetM": -0.057,
+      "label": "Posterior coronal chorion\u2013decidua basalis",
+      "reason": "The prescribed middle coronal plane crosses amniotic and maternal rooms. A measured posterior offset to Z = \u221257 mm isolates the maternal intervillous chamber beneath the chorionic plate.",
+      "pass": true,
+      "wallTriangles": 2716,
+      "lumenTriangles": 1010,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-decidual-intervillous-chamber"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-section-source.10d",
+        "sha256": "657b704aaf5a2c865aabc45cc3f8cb2e04693611fab79a16af48536bf8be80e0",
+        "bytes": 430656
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/coronal-chorion-decidua-basalis-posterior.json",
+        "sha256": "566dc08a6fc30ea15b9773cc4ddad983d757c33dc18a20902ead4510326a356d",
+        "bytes": 1360
+      }
+    },
+    "axial-three-vessel-umbilical-cord": {
+      "roster": "axial-three-vessel-umbilical-cord",
+      "scope": "cord",
+      "plane": [
+        0,
+        1,
+        0,
+        -0.035
+      ],
+      "registration": {
+        "sac": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 0.0096068535100902,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.07028089,
+                -0.03650194
+              ],
+              [
+                0.06393481,
+                0.05772064
+              ]
+            ],
+            "vertices": 144
+          },
+          {
+            "enclosedPositiveContour": true,
+            "areaM2": 0.00111202764680305,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.03984383,
+                -0.0065865
+              ],
+              [
+                -0.00047887,
+                0.03059095
+              ]
+            ],
+            "vertices": 144
+          }
+        ],
+        "maternal": [],
+        "vessels": [
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 8.381317572515001e-05,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.02111037,
+                0.00144931
+              ],
+              [
+                -0.01012441,
+                0.011362
+              ]
+            ],
+            "vertices": 144
+          },
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 3.7285195713550014e-05,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.01907375,
+                0.01770098
+              ],
+              [
+                -0.01181693,
+                0.02437726
+              ]
+            ],
+            "vertices": 144
+          },
+          {
+            "enclosedPositiveContour": false,
+            "areaM2": 3.4648729408149926e-05,
+            "axes": [
+              0,
+              2
+            ],
+            "boundsM": [
+              [
+                -0.03251268,
+                0.01056819
+              ],
+              [
+                -0.02555821,
+                0.01704191
+              ]
+            ],
+            "vertices": 144
+          }
+        ]
+      },
+      "angleDegrees": 0.0,
+      "offsetM": 0.035,
+      "label": "Axial three-vessel umbilical cord",
+      "reason": "The prescribed Y = 35 mm axial plane passes sac plus cord in the full parent. Rule 9b uses a same-frame shaft crop retaining all three contour areas on that exact plane and resolves the blood lumina with the single aggregate picker.",
+      "pass": true,
+      "wallTriangles": 7818,
+      "lumenTriangles": 1386,
+      "pickGroups": {
+        "0": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "1": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#uteroplacental-membranes-and-cord-tissue",
+        "2": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2#umbilical-two-artery-one-vein-cord-lumen"
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/cord-section-source.10d",
+        "sha256": "8d5398ea95070032b00882e7548ff8200a923baabc7f61535c9abbb535aa81b5",
+        "bytes": 316608
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/axial-three-vessel-umbilical-cord.json",
+        "sha256": "2d1b39ca14d264a350b3d0818e0c0521fd2ae17ab456a84cff6acbf5d0c7352d",
+        "bytes": 1362
+      }
+    }
+  },
+  "stages": {
+    "GA08": {
+      "daysObstetric": 56,
+      "stageMembraneMode": "separate",
+      "geometricTeachingVolumesML": {
+        "sac": 56.57667011148727,
+        "maternal": 16.77921395936187,
+        "coelom": 1.0587902963330693
+      },
+      "normativeGAFluidVolumeClaim": false,
+      "concordantInterfaceVertices": 0,
+      "closestComparedVertexSeparationM": 0.006464244928271241,
+      "coordinateToleranceM": 1.4e-05,
+      "modelBoundsM": [
+        [
+          -0.03994845971465111,
+          -0.02239999920129776,
+          -0.043950989842414856
+        ],
+        [
+          0.03855527937412262,
+          0.06831999868154526,
+          0.032871928066015244
+        ]
+      ],
+      "exactCordPlaneABCD": [
+        0,
+        1,
+        0,
+        -0.019600000000000003
+      ],
+      "vesselContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 1.2586704693350007e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.00978927,
+              0.00211079
+            ],
+            [
+              -0.00561465,
+              0.00602836
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical vein"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 5.599197359599934e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.00920975,
+              0.00853259
+            ],
+            [
+              -0.00645207,
+              0.01117108
+            ]
+          ],
+          "vertices": 142,
+          "label": "umbilical artery B"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 5.201642727700001e-06,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01421711,
+              0.00552756
+            ],
+            [
+              -0.01157436,
+              0.00808605
+            ]
+          ],
+          "vertices": 140,
+          "label": "umbilical artery A"
+        }
+      ],
+      "registrationFrame": "Maternal basal plate to fetal +Y",
+      "members": {
+        "whole": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/wall.10d",
+          "sha256": "716bce1316cd5e429bd2342d758424ef4c9050a364e9def2982baf2bab4c00e1",
+          "bytes": 241152
+        },
+        "maternalChamberWithRootedStem": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/maternal.10d",
+          "sha256": "21ec51428efa22fda1c8a6953b608499af9118bdb96017d6b94c761f867ae6e9",
+          "bytes": 40320
+        },
+        "exactDissection": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/registered-dissection.10d",
+          "sha256": "726250946025709114b501147ac57b1a2f249a8e52c311a162e8c19be928b916",
+          "bytes": 150272
+        },
+        "amnion": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/amnion.10d",
+          "sha256": "4a4a44d804b1bcab63d9f01b635f3fdafc4f5aac5d5493405016f5816a091765",
+          "bytes": 7360
+        },
+        "chorionLaeve": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/chorion-laeve.10d",
+          "sha256": "6bea452633d5673c7efabecf5d27ad01117cd71980cf1a7b0bd174652e9a56ad",
+          "bytes": 7360
+        },
+        "deciduaBasalis": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/decidua-basalis.10d",
+          "sha256": "9196e518eba2354600dd57e436cc46afecfa3015ee9e4792f28fb1b7d856ce32",
+          "bytes": 15936
+        },
+        "extraembryonicCoelom": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/coelom.10d",
+          "sha256": "6d5ebf17fd42cd4116441caa474f02da069804cf73cff20a76bafe28b5366d18",
+          "bytes": 17216
+        },
+        "deciduaCapsularis": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/decidua-capsularis.10d",
+          "sha256": "ecefdfecf9c663d3283b2766f0e50c2766e02b14c5c8174d8b5bbe52e6f39fc6",
+          "bytes": 13504
+        }
+      }
+    },
+    "GA18": {
+      "daysObstetric": 126,
+      "stageMembraneMode": "apposed",
+      "geometricTeachingVolumesML": {
+        "sac": 716.1270453353202,
+        "maternal": 216.25413628518226
+      },
+      "normativeGAFluidVolumeClaim": false,
+      "concordantInterfaceVertices": 51,
+      "closestComparedVertexSeparationM": 6.158964020171334e-08,
+      "coordinateToleranceM": 1.4e-05,
+      "modelBoundsM": [
+        [
+          -0.09640925377607346,
+          -0.03999999910593033,
+          -0.110003262758255
+        ],
+        [
+          0.1064399778842926,
+          0.12200000137090683,
+          0.06841918081045151
+        ]
+      ],
+      "exactCordPlaneABCD": [
+        0,
+        1,
+        0,
+        -0.035
+      ],
+      "vesselContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 8.381317572515001e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.02111037,
+              0.00144931
+            ],
+            [
+              -0.01012441,
+              0.011362
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical vein"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 3.7285195713550014e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.01907375,
+              0.01770098
+            ],
+            [
+              -0.01181693,
+              0.02437726
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical artery B"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 3.4648729408149926e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.03251268,
+              0.01056819
+            ],
+            [
+              -0.02555821,
+              0.01704191
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical artery A"
+        }
+      ],
+      "registrationFrame": "Maternal basal plate to fetal +Y",
+      "members": {
+        "whole": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/wall.10d",
+          "sha256": "a4b7c37d1bd88cbb5cc5d7c38c937d40261dccc6254e546a95acb6854e954d59",
+          "bytes": 224384
+        },
+        "maternalChamberWithRootedStem": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/maternal.10d",
+          "sha256": "57b2acbdac2e8fa0fea08384d1fbaa76c68f608fa06d7096ae65745f6fc87fc8",
+          "bytes": 47296
+        },
+        "exactDissection": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/registered-dissection.10d",
+          "sha256": "842b53a0a9f7f5b2ec849aeb5292f58525907a686e454e9cf58f2d99ebd8525d",
+          "bytes": 132480
+        },
+        "amnion": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/amnion.10d",
+          "sha256": "77ecbdec86b50e5a241fcd566e66145e055caa26d46f76bced940ba31dd24e1d",
+          "bytes": 13504
+        },
+        "chorionLaeve": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/chorion-laeve.10d",
+          "sha256": "b823171623a097162fc5663c1e24cdd9eedc755663d00b49b22ec4d853fdb631",
+          "bytes": 13504
+        },
+        "deciduaBasalis": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/decidua-basalis.10d",
+          "sha256": "595b75e42dcb23321ab00946565d63e40e881ec3f2d5e111e43cfa5b8802cef0",
+          "bytes": 15936
+        }
+      }
+    },
+    "GA28": {
+      "daysObstetric": 196,
+      "stageMembraneMode": "apposed",
+      "geometricTeachingVolumesML": {
+        "sac": 1617.4950536636607,
+        "maternal": 583.4788929847892
+      },
+      "normativeGAFluidVolumeClaim": false,
+      "concordantInterfaceVertices": 51,
+      "closestComparedVertexSeparationM": 6.478136936199047e-08,
+      "coordinateToleranceM": 1.4e-05,
+      "modelBoundsM": [
+        [
+          -0.14408427476882935,
+          -0.05040000006556511,
+          -0.16415265202522278
+        ],
+        [
+          0.15998582541942596,
+          0.15372000634670258,
+          0.10198314487934113
+        ]
+      ],
+      "exactCordPlaneABCD": [
+        0,
+        1,
+        0,
+        -0.04410000000000001
+      ],
+      "vesselContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.0001731778272451502,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.02733147,
+              0.00026074
+            ],
+            [
+              -0.01160045,
+              0.01456593
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical vein"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 7.70391029787999e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.02441507,
+              0.02371253
+            ],
+            [
+              -0.0140237,
+              0.03334639
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical artery B"
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 7.159202394079942e-05,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.04365799,
+              0.01342001
+            ],
+            [
+              -0.03369978,
+              0.02276138
+            ]
+          ],
+          "vertices": 144,
+          "label": "umbilical artery A"
+        }
+      ],
+      "registrationFrame": "Maternal basal plate to fetal +Y",
+      "members": {
+        "whole": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/wall.10d",
+          "sha256": "c075ca949c39792b83aec0620c0f49739926601b6705e5bfe3b2c4fdc0b83273",
+          "bytes": 224384
+        },
+        "maternalChamberWithRootedStem": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/maternal.10d",
+          "sha256": "00a948a1a2f1f5ed6aa4ee31036c1b179bc172a674aa122e781b5adc612b02d2",
+          "bytes": 47040
+        },
+        "exactDissection": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/registered-dissection.10d",
+          "sha256": "059997eee401eaf18c59eaa864928ecddf59530aabd1fdce351234c06370115f",
+          "bytes": 132992
+        },
+        "amnion": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/amnion.10d",
+          "sha256": "05982af82605f5cb6d05d17ebfef46d94d2c099627a256d9e2b1f203855ccfc4",
+          "bytes": 13504
+        },
+        "chorionLaeve": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/chorion-laeve.10d",
+          "sha256": "7b5d054317be1b568b73167ae6a057a7f476086e25fb39e7772bb1264af8ce69",
+          "bytes": 13504
+        },
+        "deciduaBasalis": {
+          "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/decidua-basalis.10d",
+          "sha256": "4a6746bddc751d06121d3eab8b02055e2f778f12a62a2648a77bd0c772877a0b",
+          "bytes": 15936
+        }
+      }
+    }
+  },
+  "scope": "Native engineering and schematic developmental anatomy verification",
+  "observations": [
+    "Three separately sealed native state surfaces use a common basal-to-fetal axis and obstetric age metadata. GA08 shows a separate extraembryonic crescent and capsularis patch. Later stage registered amnion and smooth chorion share sampled contact vertices. Stage growth dimensions are teaching shapes, without normative fluid-volume interpretation.",
+    "The fetal\u2013maternal distinction in the native model is fetal chorionic rooting versus maternal decidua and maternal intervillous-space geography. The distal placental villous projection is physically attached to the chorionic roof and never detached into the maternal chamber.",
+    "The fetal-side cord sheath is welded directly to the full amniotic floor and fetal plate. Three physically separate closed vessel voids occupy the Wharton jelly stem. Verified axial full versus local geometric lumen areas are approximately 83.813, 37.285 and 34.649 teaching mm\u00b2.",
+    "The exact parent axial plane includes amniotic fluid and cord geometry. Rule 9b uses the same-coordinate cord crop and correct aggregate vessel IRI. Rule 9a companions isolate amnion and posterior maternal chamber. Exact mixed parents and contours are retained.",
+    "The coarse 56\u00b3 diagnostic, retained separately, showed two diagonal fetal-vessel to sac voxel routes near the distal teaching crop: artery B through X\u2248\u221220/Z\u224825/Y\u224858 mm and vein through X\u2248\u221212/Z\u224811/Y\u224858 mm. The corresponding geometric vessel walls were closed. The final field adjudication reports which off-target routes persisted.",
+    "Refinement on the same intact native wall removes both off-target coarse amniotic connections in its diagnostic signed graph. The pinned indexed cutaway and general 10D decoder both report InsufficientBuffer on the fine working lattice. The sealed primary therefore uses the loadable coarse field. Its same-wall sac and maternal sections and local cord source remain independently source-bound.",
+    "The coarse 48\u00b3 maternal descriptor source retains one off-target artery B to sac voxel connection near the distal cord tip. Its maternal component stays isolated and the posterior plane intersects only that maternal contour. The refined 56-base diagnostic has 142,462 amniotic and 43,636 maternal positive nodes on the renderer's 111\u00b3 working grid, with none of the three cord center witnesses in either fluid component.",
+    "Full fields give distinct maternal and amniotic signed components. The local 48\u00b3 cord field gives separate positive routes for the two arteries and the vein, with closed crop margins. Local estimated vascular patency excludes physiological inflow, outflow and flow rate.",
+    "Directly inspected primary front, side and three-quarter native PNGs. The closed outer membrane dome, uneven placental skirt and asymmetric posterior thickness are distinct in the external views. Registered internal preparations show the early extraembryonic crescent, rooted villous projection, cord insertion and three cord apertures.",
+    "Attempt A crossings near the distal tapered cord and local cap planes were rejected, archived and corrected in B; B weld and full-mesh screening passed for all three stages and the local cord."
+  ],
+  "sourceTopologyPrecedent": {
+    "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/attachment.py",
+    "sha256": "a2986e5119df9139d46a69f6447e67bdf4a444b457a3c9836ffb34d89f55844a",
+    "bytes": 3537
+  },
+  "openScope": [
+    "Reference developmental states at 8, 18 and 28 obstetric weeks, nominally 56, 126 and 196 days from last menstrual period. These native teaching shapes are synthetic. Individual fetal growth, placental implantation site, dimensions and clinical placental grade are unspecified.",
+    "Three-ply understanding uses an early extraembryonic-coelomic crescent in a local membrane sector and later apposed amnion and smooth chorion laminae. GA08 local separate coelom is deliberately not a complete surrounding cavity, and patch thicknesses are teaching choices.",
+    "The basal villous projection is rooted to fetal chorionic tissue along its native seam and descends into the maternal intervillous region. The cavity is a local maternal teaching chamber with closed crop boundaries. Maternal arterial and venous openings, full villous trees, capillary branching and actual perfusion are outside this reference. GA08 chamber existence is not a continuous high-flow maternal blood claim.",
+    "The eccentric fetal-side cord root is continuous with the chorionic plate. Two smaller arterial lumina and one larger venous lumen occupy its Wharton jelly matrix; fetal and placental terminal sampling limits are closed analytically. Progressive vessel coiling is a shape assumption and no Doppler, flow, or risk inference is provided.",
+    "The pinned 56\u00b3 primary is loadable and resolves distinct maternal and amniotic components. It samples two distal off-target links from umbilical artery B and the vein to the amniotic component. The same intact wall refined field removes both links but the pinned indexed surface decoder cannot allocate its working lattice, so the refined SDFB is a signed diagnostic only. Sac and maternal cutaway planes exclude all fetal vessel contours. The same-frame local 48\u00b3 cord field verifies three independent lumen routes and supports the aggregate axial picker.",
+    "Placental span, stage wall thickness and cord dimensions use teaching coordinates, with emphasis on local structures and specimen enlargement. Dissections and native tissue patches give comparative geometry. The expansion SKL2 is a static staged registration, without patient-derived compliance or interpolation proof."
+  ],
+  "artifacts": [
+    {
+      "path": "C:/github/ontology/biomedical/FMA/fma.q42",
+      "sha256": "8079aa91db8d48176ad6e5f08c445c236343020463ccc77d0160b6309d4967e6"
+    },
+    {
+      "path": "C:/github/ontology/biomedical/uberon/uberon.q42",
+      "sha256": "bad192b68fc8db8ee60a1a11b287985118f1c21b5ca1a1e15f2b29a015679435"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave65/dev-placental-villus-r2/attachment.py",
+      "sha256": "a2986e5119df9139d46a69f6447e67bdf4a444b457a3c9836ffb34d89f55844a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/export/open-cord-section.10d",
+      "sha256": "bd5f7dda8def1bcc03034ba4c6eee19e0796fa51522ae02d19db6a73ea983d4b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview/front-view-assumed.png",
+      "sha256": "3f1f72f8f932f69e04af279a8246aa1357e8e69f98c6d227ee52db37045fcc8e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview/index.html",
+      "sha256": "2b9b33a21b523e355e7ffd19a2464a0bc9c7c85318fe7820053f621e8f02cd9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview/review-receipt.json",
+      "sha256": "ebeb1f2db6a2c0a48ccce2603f65be3551065763efac28b5352a1f60f94e4f8f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview/side-view-assumed.png",
+      "sha256": "5ef2490e252292dafaf16dac662e3d9d51dd1d93e7d0ec76613614dac37a3ae5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview/three-quarter-view-assumed.png",
+      "sha256": "342ecb421c1ec510b1f77ee9c61ffd321ca8f33fefce2dbd7495e317d4bac1f8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/preview.log",
+      "sha256": "a3aed2eaf79a61da3e81698e96cc5d51e908470e0f115b2b03cba79e5577caa6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/produce.log",
+      "sha256": "efbc31d3c5f1565c2b247e2d1f71b6876c4a867a75fc2a9ec09bc364f5cb68bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control/source.vibe",
+      "sha256": "a8d186cc945c7ecd0f078cfe783151a1615d7fc5c7dde9ae6a408299941a958a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/export/open-cord-section.10d",
+      "sha256": "6ad04457eed2262d14c361ba638937b34621a28eaf43b179c3b570de9e2cef1c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview/front-view-assumed.png",
+      "sha256": "23badf2e233e7f7ad85892a4ea62114d4b69a7cb6980cc7e80b78f47b9c3b358"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview/index.html",
+      "sha256": "e0104a8457c47808994713747b3c2bf28243c2877ac0e002546d4418f640a434"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview/review-receipt.json",
+      "sha256": "344c44839f665808cdf5252ec52d226531969b682256eba37547a8650ea1e462"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview/side-view-assumed.png",
+      "sha256": "8dc13e7cde54ed6eb7494f5b423ed34335668029f4fd797e60817e3c5be67273"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview/three-quarter-view-assumed.png",
+      "sha256": "f32e56b140c67f3f01edd71deb36cf9e1f7c74a21007267a166308530ac88b98"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/preview.log",
+      "sha256": "ecea5f356bb3357cb7c9496930ecbe4be1906cc66c94cb016f9034ba58d70ac7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/produce.log",
+      "sha256": "537886ca8f184d83594a58aa0b425a3558511b280d61e987b568434703ac7562"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-control-b/source.vibe",
+      "sha256": "8d2342bee3b4a25392672fa409c113dcaa703527ab3f1f9ae71e0a49478d7fa6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-local-probe/export/vessels.10d",
+      "sha256": "803e791f8226a0bf8ebcd7d44b3c2362fc656ac562bc737d943e9723acec80b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-local-probe/export/wall.10d",
+      "sha256": "cfa03505e1a2fd88f439ddcc148e42e92ad3d513ff262f011610617272e5253d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-local-probe/geometry-receipt.json",
+      "sha256": "b66f37b81aa60941925857d6e0dbe12b98e65ff3fdc49f33be61975cca9fc32c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-local-probe/produce.log",
+      "sha256": "2933598721fc579f7cce14ab0953b30f48bbb83040226c2cc82432010e88ee5f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/cord-local-probe/source.vibe",
+      "sha256": "0ee92c7038cd9460e34d03d5459745b81c7239e7a3d9717595a2e58f4d88afa5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/field-registration.json",
+      "sha256": "31d5cb8736a3350826a131be972bcb2ff428016987d8e4bd39defbd013362b87"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/amnion.10d",
+      "sha256": "4a4a44d804b1bcab63d9f01b635f3fdafc4f5aac5d5493405016f5816a091765"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/chorion-laeve.10d",
+      "sha256": "6bea452633d5673c7efabecf5d27ad01117cd71980cf1a7b0bd174652e9a56ad"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/decidua-basalis.10d",
+      "sha256": "9196e518eba2354600dd57e436cc46afecfa3015ee9e4792f28fb1b7d856ce32"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/decidua-capsularis.10d",
+      "sha256": "ecefdfecf9c663d3283b2766f0e50c2766e02b14c5c8174d8b5bbe52e6f39fc6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/export/registered-dissection.10d",
+      "sha256": "726250946025709114b501147ac57b1a2f249a8e52c311a162e8c19be928b916"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview/front-view-assumed.png",
+      "sha256": "ea498ee660b1e7b81c447a1fd885005bdf8684a4b1de5211b0b3d6b8b4df1c4f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview/index.html",
+      "sha256": "b1706168cbeab3f28ad2acf194972c8c6ae26ea8badfc577fb51d185651f0b0e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview/review-receipt.json",
+      "sha256": "a649158a350ff94f9031485422673800f13fff0104b14bb099b74be54e54921b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview/side-view-assumed.png",
+      "sha256": "5d4d1eb921eb7abab07ab8f99411bb3c1a1ac836a35c51604de7905dcc0a8d03"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview/three-quarter-view-assumed.png",
+      "sha256": "b0aa6c63dd525590ad6c8ad0e2fcad9bed3fda72c940ad93855c7860d9fcb4b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/preview.log",
+      "sha256": "bdd5c49b61684bcc747b45bf4862aad6fc991b434eccf0167490643e062c01a3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/produce.log",
+      "sha256": "6b0574cb4c0e849679f9a1c9f75f5bcdd86459f789a614d3bc713b0af4396373"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-dissection-b/source.vibe",
+      "sha256": "44138705eb5d95d28eeaf4303bcff5c6a789f92ce3b3adcbd8ecdef5ac9e7ede"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/coelom.10d",
+      "sha256": "6d5ebf17fd42cd4116441caa474f02da069804cf73cff20a76bafe28b5366d18"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/maternal.10d",
+      "sha256": "21ec51428efa22fda1c8a6953b608499af9118bdb96017d6b94c761f867ae6e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/sac.10d",
+      "sha256": "6575f4a344be2853c7bd908e30fb7382b191981fabb28e562122f02b0b01cbae"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/vessels.10d",
+      "sha256": "3315c093f20329dc882693740a6f9013ca2c6e83d740047f26164370166af149"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/export/wall.10d",
+      "sha256": "716bce1316cd5e429bd2342d758424ef4c9050a364e9def2982baf2bab4c00e1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/geometry-receipt.json",
+      "sha256": "7b5c68f051f302c1c30c1926998982a9ce1f68080d92c0ca31eb4b822ddd0084"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview/front-view-assumed.png",
+      "sha256": "8f65b237cc1d317b0de2910b833bb0f5a8b7a6d083547288b8436adcb9b9253c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview/index.html",
+      "sha256": "f0a8a105276e59cf470d677f0568bc365bdae9975b5b6c12b34a914760d01946"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview/review-receipt.json",
+      "sha256": "7d7e1eb062b7d58db30cc5040d98de2b2898342cf44c3dd71df9ada15745ddde"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview/side-view-assumed.png",
+      "sha256": "a4d64b969aeb945b320a2a9f90388482ef7d7021d60d35831d7bb35234549e5b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview/three-quarter-view-assumed.png",
+      "sha256": "27b6b92fd28f6a459ddf03ea06f4ea6fa1a82b510eb69d8f8e91dd200a949813"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/preview.log",
+      "sha256": "649b8673ae17f5207d2fed46f74fafe665826d3f80ee3760b249d49e38c80cc7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/produce.log",
+      "sha256": "253437ed10516144fde7a5bde1feccbff96408a36ad6a7239349cabb3bfcbcbd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga08-geometry/source.vibe",
+      "sha256": "53ef7644f2759a77d702f9e48732842a7606e7e19980c43c8d88782b29f5c8e5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/amnion.10d",
+      "sha256": "77ecbdec86b50e5a241fcd566e66145e055caa26d46f76bced940ba31dd24e1d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/chorion-laeve.10d",
+      "sha256": "b823171623a097162fc5663c1e24cdd9eedc755663d00b49b22ec4d853fdb631"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/decidua-basalis.10d",
+      "sha256": "595b75e42dcb23321ab00946565d63e40e881ec3f2d5e111e43cfa5b8802cef0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/export/registered-dissection.10d",
+      "sha256": "842b53a0a9f7f5b2ec849aeb5292f58525907a686e454e9cf58f2d99ebd8525d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview/front-view-assumed.png",
+      "sha256": "d3b2b5eac5052e60f1daac548bc26d3051d0e4be6676dfce705937e50f1b7399"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview/index.html",
+      "sha256": "d28bc47b13276c0ab6e9dd484ee6fea7dac5870a9f6d882a4e081f59bddefa75"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview/review-receipt.json",
+      "sha256": "5419c8a2bfdc5a76c42237795504f522fe7549ffcb52c0e700700a827a6337a0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview/side-view-assumed.png",
+      "sha256": "40ce18197be60877e6d1fc88bf33980bc894a5f1a830a4eb132a95f24f3e6840"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview/three-quarter-view-assumed.png",
+      "sha256": "10f86f6069a0bd9ddad6317c5db3286427d35945f1273e62774df0468edb2bda"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/preview.log",
+      "sha256": "ce09f0fc1c38c8002f88b57c816c1812a098113940070f5c1e8976b17d374772"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/produce.log",
+      "sha256": "556b621e7696999698b76abb50699b63950c00ddf409d0c2ba09c22c7fd9bf29"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-dissection-b/source.vibe",
+      "sha256": "f72b55ea91dccb5e6cbba37ac4abd96c49246abf069839357ec3bda406047469"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/maternal.10d",
+      "sha256": "57b2acbdac2e8fa0fea08384d1fbaa76c68f608fa06d7096ae65745f6fc87fc8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/sac.10d",
+      "sha256": "87a162ec82eb3f320570a48320a5d89e5c471d1c99fdc0fe297e1a7ee12e3519"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/vessels.10d",
+      "sha256": "f0feb34e7e524d1ef60f5979680a4134c07f98889828bf1ca3de5788b222cd8e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/export/wall.10d",
+      "sha256": "a4b7c37d1bd88cbb5cc5d7c38c937d40261dccc6254e546a95acb6854e954d59"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/geometry-receipt.json",
+      "sha256": "b31e056897a3173c8134493681fbd42b293801b9b07dd866df52f8ff97062b4c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview/front-view-assumed.png",
+      "sha256": "a481ccc2a85b0ab86212153519102dd63862fdccf2eef41e349e6d8ab115a097"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview/index.html",
+      "sha256": "8082963f31ee914df90261e3e07bddecfc61e968b8cd39a28424755e312b8490"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview/review-receipt.json",
+      "sha256": "c1ec0ba3e4ad9586799009fb05abb7ed95734cbecfc00f922c7511a624898e88"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview/side-view-assumed.png",
+      "sha256": "698647cd6b63cac32ffad1931d8606f13fa964ecc22deca4c48c88b9c43de272"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview/three-quarter-view-assumed.png",
+      "sha256": "debc5e17e3e3962cde918c2c0fd617807ab098697a5ca1eae7a13fc5ca9130f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/preview.log",
+      "sha256": "552eef23d5818d3bfd83235f8d8193cc2cdd148f04eb421f53f990052968d562"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/produce.log",
+      "sha256": "b3195a7e279b52f66b7d784b031a78f6de6b4416df9d450e38fe03a9aaa6caca"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga18-geometry/source.vibe",
+      "sha256": "2c5f6da5f654e854334f3ff2c0bbcdf4eda1363292cfd5d7b411af43d8ac3edd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/amnion.10d",
+      "sha256": "05982af82605f5cb6d05d17ebfef46d94d2c099627a256d9e2b1f203855ccfc4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/chorion-laeve.10d",
+      "sha256": "7b5d054317be1b568b73167ae6a057a7f476086e25fb39e7772bb1264af8ce69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/decidua-basalis.10d",
+      "sha256": "4a6746bddc751d06121d3eab8b02055e2f778f12a62a2648a77bd0c772877a0b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/export/registered-dissection.10d",
+      "sha256": "059997eee401eaf18c59eaa864928ecddf59530aabd1fdce351234c06370115f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview/front-view-assumed.png",
+      "sha256": "4729904177df2d907bfac6284ea5f023c28decdc3121187278d451f2770a62cf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview/index.html",
+      "sha256": "ee28b1abcd92250c0d300ad363967beb9728583855d1db2127af6221625ec791"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview/review-receipt.json",
+      "sha256": "ff91a7caf242d7e770347cc188c8ef97b59a0be09098335f597f5a01eae3c215"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview/side-view-assumed.png",
+      "sha256": "481ac4521fc3e21bd7cd191cf3e10f9ed28aa08006c29af70b9ca4a6e21ffc36"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview/three-quarter-view-assumed.png",
+      "sha256": "fd71f899447406e1d8f787cffcd17f64d2fc6a4e8873e5fbbdb8d64a4a930a95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/preview.log",
+      "sha256": "23dc3aea65cd196ecde3db3eb883449764e63463f68d7b4773dc8d378d3beed5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/produce.log",
+      "sha256": "49af478253c1cc5f6b6cf340020e385a495c22e1853b0700639f33ee394df240"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-dissection-b/source.vibe",
+      "sha256": "51fb16ae14f368d9cfbd0dab929f23bf32f663356fcb8c3f120202c8ce4c3d45"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/maternal.10d",
+      "sha256": "00a948a1a2f1f5ed6aa4ee31036c1b179bc172a674aa122e781b5adc612b02d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/sac.10d",
+      "sha256": "a41095dffe2e3daefb94378f8cd39ddb7fab4978e2bae1ce02680e0b70730727"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/vessels.10d",
+      "sha256": "ad55e1fad5935fb35b0a6feda5fb2b093b548623d1026ffe0b1eb9bcd4a6d377"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/export/wall.10d",
+      "sha256": "c075ca949c39792b83aec0620c0f49739926601b6705e5bfe3b2c4fdc0b83273"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/geometry-receipt.json",
+      "sha256": "a6779e0bad23d37fce4d82db44e4c7a97a7246fcc43a815fe22b43767d86792c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview/front-view-assumed.png",
+      "sha256": "7ec32d037da925beafe57bc01fbf7988a4ef10801b17b80569d307baa8767049"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview/index.html",
+      "sha256": "9ae909c958280248aae9f7db8420c67ace15a9bdde22b477c6885ca63be44636"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview/review-receipt.json",
+      "sha256": "e2fa38002d0c1d7f91415902ede7b9a6282754ad5a3225e7f81ef0a912e3a456"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview/side-view-assumed.png",
+      "sha256": "76c58efcbbdb29e093ba72915366a158c9a5ee60d931e6ab73c5fda9770a448b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview/three-quarter-view-assumed.png",
+      "sha256": "15bb407ec2ead4003d0edaee07398cc6dbfd0b67d1e0345b48f65acceb702a72"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/preview.log",
+      "sha256": "16e36c39d493fdd568f5362f1e0a0a8d77d1031c1fb9ecca5bbcee20b27b1fc7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/produce.log",
+      "sha256": "4f0f57f8e843ac37bf5579f8994f115645e04f6cf76f2fd1b9fefc4b9428981d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/ga28-geometry/source.vibe",
+      "sha256": "cea6640e07c3caadbd1ad8a9d78389bc9a69da16453c58b64f5ce7eab01c4b4f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/export/maternal-villous-attachment.10d",
+      "sha256": "e8276a034c001684eccbd6aad0ee7410ecd0c2d8bddc0695bc9b58087545d04b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/export/sagittal-fetal-cord-insertion.10d",
+      "sha256": "8edb01596c41768f636d8c16f7ba90ac5ed26900ca19e7a9918cae6ae2ee26f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment/front-view-assumed.png",
+      "sha256": "d4c6f9b76b70512b6e80011dd994a37d80e2fbf7ad9da657af70fb4afef4738f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment/index.html",
+      "sha256": "c7a112bfc2476490ec910c71315aa4cb29148585da357596400653e23bdcbf8f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment/review-receipt.json",
+      "sha256": "97e084442e20de6e1e43aebca1b0b43f50dd5b09c68f94d0b456ff928ba9594c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment/side-view-assumed.png",
+      "sha256": "0b27820b821a2becb35d133a7a421e1554ec23584bcb73926b05f7e171af9695"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment/three-quarter-view-assumed.png",
+      "sha256": "9286827d9e54a1a49fb71b410d466c7b025f964bd4974f426ab559c22b01aa72"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-maternal-villous-attachment.log",
+      "sha256": "9d172edf337484b5c1f2993a7a3b4e49b2d0fb5129de6e51516a1f539ef591d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion/front-view-assumed.png",
+      "sha256": "322c5f627d1241f00a131530b073dde670f6e89ff44b2e3e8efa928fb0c9de62"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion/index.html",
+      "sha256": "f46c45b11b6bd935d7cd5cbd172d1a3be3a22283ab6c7dd6093a9b11539b3e9e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion/review-receipt.json",
+      "sha256": "538f2a3bd3274224b8dcc0f8a0887f6403b1a0b555fefb63e1c82de504b1f998"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion/side-view-assumed.png",
+      "sha256": "dacc4761990d5982e0691c55eb26724be7493c4782fa09ab5ed5626a0f0e736e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion/three-quarter-view-assumed.png",
+      "sha256": "0e8332848a4d93cba1bf3ac341619d204e64357d5cf9df64c145d5d6ca091180"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/preview-sagittal-fetal-cord-insertion.log",
+      "sha256": "1dadc4c6816f3dae6f5ea73b08eca1f4e30414308e53b247f32d468cc9463461"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/produce.log",
+      "sha256": "990f256e868cb9c48c8d7990956cad45ac519b93a873e1f8c5d31df14d3c1389"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/interface-details/source.vibe",
+      "sha256": "707e85e2cac7c43741e5c5560458081d41a3f88238b0fff6c35884b40bb1d27a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-b/export/sections/axial-three-vessel-umbilical-cord.json",
+      "sha256": "2d1b39ca14d264a350b3d0818e0c0521fd2ae17ab456a84cff6acbf5d0c7352d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-b/export/sections/coronal-chorion-decidua-basalis-posterior.json",
+      "sha256": "566dc08a6fc30ea15b9773cc4ddad983d757c33dc18a20902ead4510326a356d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-b/export/sections/midsagittal-cord-insertion-oblique.json",
+      "sha256": "91cc7712e2fe277f6152672550f369bc59428996072172d09544af5572a87faf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-b/produce.log",
+      "sha256": "5325f89fdc9bf06198d33e7dd883f2675e21a7428a6d1354db16246dd197bde1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-b/source.vibe",
+      "sha256": "b75192cc2b80680def02c49757c9bef3a7b720ef33f41c995fcb7718c2f57255"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-refined/produce.log",
+      "sha256": "d99b55ea45a8f5105fb1298bf200c7e1917d0aff29247ad7f9ff95c43996d580"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-descriptors-refined/source.vibe",
+      "sha256": "b75192cc2b80680def02c49757c9bef3a7b720ef33f41c995fcb7718c2f57255"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/cord/export/cord-section-source.10d",
+      "sha256": "8d5398ea95070032b00882e7548ff8200a923baabc7f61535c9abbb535aa81b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/cord/export/cord.sdfb",
+      "sha256": "229d069381d2c2c80470b475cbc91d31cd0c9d323a41ef661ec3f1de48fb2270"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/cord/produce.log",
+      "sha256": "6b70e15c5d15ffcee5c630a7ef73a105a5d62db18a1a07eae2ae433cc41648aa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/cord/source.vibe",
+      "sha256": "de02c33fe104055e80eff7e35df3e3a1a9ef5bd2697b47a61fe17202b1985fb9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/maternal/export/maternal-section-source.10d",
+      "sha256": "657b704aaf5a2c865aabc45cc3f8cb2e04693611fab79a16af48536bf8be80e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/maternal/export/maternal.sdfb",
+      "sha256": "c99bfd95385b3ba56c6a38de44f60cb0625a34a1579ad01182d1d050a44729db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/maternal/produce.log",
+      "sha256": "5c6e8299df9fc55f8e72131ba7a19f5908c3e36dfb8cd2ae7069190432019185"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/maternal/source.vibe",
+      "sha256": "5f5879346bfc4274e7022b1b324c7ace8f5c858195e1680eb15a7dda4eb573fc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.10d",
+      "sha256": "f260a3894635c2fc771affec190638107c757cd32cb6f4dc1b63b2f1010c41d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.sdfb",
+      "sha256": "6470ef7d5accefb95bac917aacc013d1f50ca2ead9c1929dc1e6b519fb89e1bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/export/sac-section-source.10d",
+      "sha256": "b765540809c780250bc8155e7d57b9a01e288eb3987423ac4c9152407d02c70a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/export/sac.sdfb",
+      "sha256": "6470ef7d5accefb95bac917aacc013d1f50ca2ead9c1929dc1e6b519fb89e1bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/produce.log",
+      "sha256": "66e2b3e74fe9f6091e9686659b823233f20eaf96765b3af2d76a579dc6a4f997"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac/source.vibe",
+      "sha256": "e7b64cecd35c6e1a136198603d5923baa4335cdae6c9ed692e8fd61fbc42540f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.10d",
+      "sha256": "086e33e92f52c786a02737c8c1c520cb11cdf6452065df3583b2a0f4f70ee561"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.sdfb",
+      "sha256": "47b680b559ec0575612120a1ad17e9def68dec8e5d5e25509753840abdb370d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/export/sac-section-source.10d",
+      "sha256": "94a83f08a2a7b802d3c8092a5652bb106fb42d103f41c6fc5ed8837324d8e088"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/export/sac.sdfb",
+      "sha256": "47b680b559ec0575612120a1ad17e9def68dec8e5d5e25509753840abdb370d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/produce.log",
+      "sha256": "c3a85ac781f8630c754e6dd63d2bb81988832f76d8544f859d8f6619e7aa1776"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/native-fields/sac-refined/source.vibe",
+      "sha256": "ef10bd99ea29e4e30377d30bfca4ecbac9f851130c644c8b28b8fbb7b5902cff"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/plane-registration.json",
+      "sha256": "5229a1138b15c5f9f4abf04eb28940d932b9fe6f20cb268b53785d0ca36a8f5c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/refinement-adjudication.json",
+      "sha256": "c556fe8cbc4ca6564a1fa860773e9b0aa4f5e544af8ea7d26bfd8764e9345933"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/signed-cord.json",
+      "sha256": "2015c0171fb1f59fff09e01359c9771e5712599b4c43d047768176a6cfd6d609"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/signed-maternal.json",
+      "sha256": "71b82e027f252cfe306fdedcfcc3bc26b7c9c877b55b4828dc906f2c58ca21ac"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/signed-primary-select.json",
+      "sha256": "2b3bff32bcc6d201e32198350aa38ae31581954a63e4d49f6dfefbf429baf7e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/signed-sac.json",
+      "sha256": "2b3bff32bcc6d201e32198350aa38ae31581954a63e4d49f6dfefbf429baf7e2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/attempt-b/stage-registration.json",
+      "sha256": "a572c175fba8e1951cf74c39ba3f32f8e9540b1aa630567498c080a1f71c99bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/author.py",
+      "sha256": "2678d281f81aaeb4e59d023a6c84fd7afe256436d87082c0b393b71f1175945e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/authorship.n3",
+      "sha256": "c9a82dcd5b02697bf49d7f9fc1ce9db37ecbc9b05b41927a5827faeb00ce300c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/bundle-member-verification.json",
+      "sha256": "cc104f204c3b2d707a08eef2dd03d5ab215cfafa7ba65c848e41ddb46446cfc2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/cavity-iri-gate.json",
+      "sha256": "36f18c0418a5da1fc357ca43193c937af6a88269c9dda3740ed60bb6e941ff15"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/compile-element.log",
+      "sha256": "9651271b171cde1a20d3b5e3187ba96db78c2ec94b76c201722e3e9194692751"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/compile-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.log",
+      "sha256": "446f49c3090dd9c1510de06020a3eb880bb2599cb280004b0df65ec70827451d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/element.n3",
+      "sha256": "ba65c769368d09853e8df5ded6e615e0ac78f682e82967459a0c5e2c446aec53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/element.q42",
+      "sha256": "b08fdb809af7cfc8ea20568576d2c2396a502afc4ff7ca2bc5920be08f4027a5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/element.shacl.ttl",
+      "sha256": "ab884c5153ca0025d2270fcbe7050329abb0fe972d9037c3547c5697ccbef87d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/element.shex",
+      "sha256": "7a3cdccf96f8d7ea942c3713bd82f7d80bb1e604581eed459821d6c90f8b9908"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/cord-dissection.vibe",
+      "sha256": "8d2342bee3b4a25392672fa409c113dcaa703527ab3f1f9ae71e0a49478d7fa6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/cord.vibe",
+      "sha256": "de02c33fe104055e80eff7e35df3e3a1a9ef5bd2697b47a61fe17202b1985fb9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga08-dissection.vibe",
+      "sha256": "44138705eb5d95d28eeaf4303bcff5c6a789f92ce3b3adcbd8ecdef5ac9e7ede"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga08-state.vibe",
+      "sha256": "53ef7644f2759a77d702f9e48732842a7606e7e19980c43c8d88782b29f5c8e5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga18-dissection.vibe",
+      "sha256": "f72b55ea91dccb5e6cbba37ac4abd96c49246abf069839357ec3bda406047469"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga18-state.vibe",
+      "sha256": "2c5f6da5f654e854334f3ff2c0bbcdf4eda1363292cfd5d7b411af43d8ac3edd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga28-dissection.vibe",
+      "sha256": "51fb16ae14f368d9cfbd0dab929f23bf32f663356fcb8c3f120202c8ce4c3d45"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/ga28-state.vibe",
+      "sha256": "cea6640e07c3caadbd1ad8a9d78389bc9a69da16453c58b64f5ce7eab01c4b4f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/interface-details.vibe",
+      "sha256": "707e85e2cac7c43741e5c5560458081d41a3f88238b0fff6c35884b40bb1d27a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/maternal.vibe",
+      "sha256": "5f5879346bfc4274e7022b1b324c7ace8f5c858195e1680eb15a7dda4eb573fc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/sac.vibe",
+      "sha256": "e7b64cecd35c6e1a136198603d5923baa4335cdae6c9ed692e8fd61fbc42540f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authoring/section-descriptors.vibe",
+      "sha256": "b75192cc2b80680def02c49757c9bef3a7b720ef33f41c995fcb7718c2f57255"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/authorship.n3",
+      "sha256": "c9a82dcd5b02697bf49d7f9fc1ce9db37ecbc9b05b41927a5827faeb00ce300c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/cord-section-source.10d",
+      "sha256": "8d5398ea95070032b00882e7548ff8200a923baabc7f61535c9abbb535aa81b5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/cord.sdfb",
+      "sha256": "229d069381d2c2c80470b475cbc91d31cd0c9d323a41ef661ec3f1de48fb2270"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/diagnostics/ga18-refined-signed-field.sdfb",
+      "sha256": "47b680b559ec0575612120a1ad17e9def68dec8e5d5e25509753840abdb370d7"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/dissection/axial-three-vessel-cord.10d",
+      "sha256": "6ad04457eed2262d14c361ba638937b34621a28eaf43b179c3b570de9e2cef1c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/dissection/maternal-villous-attachment.10d",
+      "sha256": "e8276a034c001684eccbd6aad0ee7410ecd0c2d8bddc0695bc9b58087545d04b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/dissection/sagittal-fetal-cord-insertion.10d",
+      "sha256": "8edb01596c41768f636d8c16f7ba90ac5ed26900ca19e7a9918cae6ae2ee26f2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/element.n3",
+      "sha256": "ba65c769368d09853e8df5ded6e615e0ac78f682e82967459a0c5e2c446aec53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/element.q42",
+      "sha256": "b08fdb809af7cfc8ea20568576d2c2396a502afc4ff7ca2bc5920be08f4027a5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/element.shacl.ttl",
+      "sha256": "ab884c5153ca0025d2270fcbe7050329abb0fe972d9037c3547c5697ccbef87d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/element.shex",
+      "sha256": "7a3cdccf96f8d7ea942c3713bd82f7d80bb1e604581eed459821d6c90f8b9908"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/identity.json",
+      "sha256": "81d6939b9edad2c8a54c183f92515e0c2528a1b9c3da90452b647166ed906d85"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "6c8a94d8eb811cc6affd4b1e40c61ad1e38358ed053d8e9fbc479ee6528bbdf6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.10d",
+      "sha256": "f260a3894635c2fc771affec190638107c757cd32cb6f4dc1b63b2f1010c41d5"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.n3",
+      "sha256": "ba65c769368d09853e8df5ded6e615e0ac78f682e82967459a0c5e2c446aec53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.q42",
+      "sha256": "c885906c0969e0a8fb928260325dd5a2ca479bcc1f9b92d9445a415f9f14b2c8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.sdfb",
+      "sha256": "6470ef7d5accefb95bac917aacc013d1f50ca2ead9c1929dc1e6b519fb89e1bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal-section-source.10d",
+      "sha256": "657b704aaf5a2c865aabc45cc3f8cb2e04693611fab79a16af48536bf8be80e0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/maternal.sdfb",
+      "sha256": "c99bfd95385b3ba56c6a38de44f60cb0625a34a1579ad01182d1d050a44729db"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "c430a8848951bf5b887fa0cf485481b3cb5bc307153115a0778bebfaf3af6880"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/placental-stage-teaching-plate.svg",
+      "sha256": "eb35d8b5c4ada3b9c866a77ab0eccc5b722a41376beae6311d8faebe44628829"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/receipts/exact-and-companion-planes.json",
+      "sha256": "5229a1138b15c5f9f4abf04eb28940d932b9fe6f20cb268b53785d0ca36a8f5c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/receipts/refinement-adjudication.json",
+      "sha256": "c556fe8cbc4ca6564a1fa860773e9b0aa4f5e544af8ea7d26bfd8764e9345933"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/receipts/stage-registration.json",
+      "sha256": "a572c175fba8e1951cf74c39ba3f32f8e9540b1aa630567498c080a1f71c99bc"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/rights/authorship.n3",
+      "sha256": "c9a82dcd5b02697bf49d7f9fc1ce9db37ecbc9b05b41927a5827faeb00ce300c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sac-section-source.10d",
+      "sha256": "b765540809c780250bc8155e7d57b9a01e288eb3987423ac4c9152407d02c70a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sac.sdfb",
+      "sha256": "6470ef7d5accefb95bac917aacc013d1f50ca2ead9c1929dc1e6b519fb89e1bd"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/axial-three-vessel-umbilical-cord.json",
+      "sha256": "2d1b39ca14d264a350b3d0818e0c0521fd2ae17ab456a84cff6acbf5d0c7352d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/coronal-chorion-decidua-basalis-posterior.json",
+      "sha256": "566dc08a6fc30ea15b9773cc4ddad983d757c33dc18a20902ead4510326a356d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/sections/midsagittal-cord-insertion-oblique.json",
+      "sha256": "91cc7712e2fe277f6152672550f369bc59428996072172d09544af5572a87faf"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/species.md",
+      "sha256": "a723565941246b8a3c478d16bf009e7c5a3fca243d998e46c41e56b197a8c160"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/amnion.10d",
+      "sha256": "4a4a44d804b1bcab63d9f01b635f3fdafc4f5aac5d5493405016f5816a091765"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/chorion-laeve.10d",
+      "sha256": "6bea452633d5673c7efabecf5d27ad01117cd71980cf1a7b0bd174652e9a56ad"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/decidua-basalis.10d",
+      "sha256": "9196e518eba2354600dd57e436cc46afecfa3015ee9e4792f28fb1b7d856ce32"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/decidua-capsularis.10d",
+      "sha256": "ecefdfecf9c663d3283b2766f0e50c2766e02b14c5c8174d8b5bbe52e6f39fc6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/extraembryonic-coelom.10d",
+      "sha256": "6d5ebf17fd42cd4116441caa474f02da069804cf73cff20a76bafe28b5366d18"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/maternal-chamber.10d",
+      "sha256": "21ec51428efa22fda1c8a6953b608499af9118bdb96017d6b94c761f867ae6e9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/placental-state.10d",
+      "sha256": "716bce1316cd5e429bd2342d758424ef4c9050a364e9def2982baf2bab4c00e1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/registered-dissection.10d",
+      "sha256": "726250946025709114b501147ac57b1a2f249a8e52c311a162e8c19be928b916"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga08/vessel-lumina.10d",
+      "sha256": "3315c093f20329dc882693740a6f9013ca2c6e83d740047f26164370166af149"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/amnion.10d",
+      "sha256": "77ecbdec86b50e5a241fcd566e66145e055caa26d46f76bced940ba31dd24e1d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/chorion-laeve.10d",
+      "sha256": "b823171623a097162fc5663c1e24cdd9eedc755663d00b49b22ec4d853fdb631"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/decidua-basalis.10d",
+      "sha256": "595b75e42dcb23321ab00946565d63e40e881ec3f2d5e111e43cfa5b8802cef0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/maternal-chamber.10d",
+      "sha256": "57b2acbdac2e8fa0fea08384d1fbaa76c68f608fa06d7096ae65745f6fc87fc8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/placental-state.10d",
+      "sha256": "a4b7c37d1bd88cbb5cc5d7c38c937d40261dccc6254e546a95acb6854e954d59"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/registered-dissection.10d",
+      "sha256": "842b53a0a9f7f5b2ec849aeb5292f58525907a686e454e9cf58f2d99ebd8525d"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga18/vessel-lumina.10d",
+      "sha256": "f0feb34e7e524d1ef60f5979680a4134c07f98889828bf1ca3de5788b222cd8e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/amnion.10d",
+      "sha256": "05982af82605f5cb6d05d17ebfef46d94d2c099627a256d9e2b1f203855ccfc4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/chorion-laeve.10d",
+      "sha256": "7b5d054317be1b568b73167ae6a057a7f476086e25fb39e7772bb1264af8ce69"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/decidua-basalis.10d",
+      "sha256": "4a6746bddc751d06121d3eab8b02055e2f778f12a62a2648a77bd0c772877a0b"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/maternal-chamber.10d",
+      "sha256": "00a948a1a2f1f5ed6aa4ee31036c1b179bc172a674aa122e781b5adc612b02d2"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/placental-state.10d",
+      "sha256": "c075ca949c39792b83aec0620c0f49739926601b6705e5bfe3b2c4fdc0b83273"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/registered-dissection.10d",
+      "sha256": "059997eee401eaf18c59eaa864928ecddf59530aabd1fdce351234c06370115f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/export/stages/ga28/vessel-lumina.10d",
+      "sha256": "ad55e1fad5935fb35b0a6feda5fb2b093b548623d1026ffe0b1eb9bcd4a6d377"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-18820-label.log",
+      "sha256": "5fb13bcc1536ef3d7123ac81a71da74786c10a397971b5bd3afa2db7bb6ce84f"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-323114-label.log",
+      "sha256": "15164928aee274c4272540fb85c88b7bfd659e57af82d4bd9eef170e17762a41"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-323121-label.log",
+      "sha256": "2224b344ee5e48a54b6a7df11d3fe8746b9512a41704b97f420c1f9cea6fc151"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-63934-label.log",
+      "sha256": "01495824ecc71faebc6da5e2c78bfcf0a6493a94acb2f6763f9f58234e113f44"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-70317-label.log",
+      "sha256": "7f1a70afdbd2f45548adec0a37d729dd70d6bd6229e3adfa43108d4063fa03e3"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-80223-label.log",
+      "sha256": "21e264bf9af74f0d9b883729932894bf3c16df6b3d06d4190891c3188b0f71af"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-85541-label.log",
+      "sha256": "8c36c69ab4e56c02445003b3f968c41e76dcf27ca5150d1817090558450a9ee1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-86477-label.log",
+      "sha256": "872575c694f0cc77549ea83367b0cfde28c8b1a1a3bb6d49ff99fe70f7e8fa0e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/fma-86478-label.log",
+      "sha256": "134969774a65298b2dac80f21dac7001fe258109a82972bf7fa845002efe445a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/identity.json",
+      "sha256": "81d6939b9edad2c8a54c183f92515e0c2528a1b9c3da90452b647166ed906d85"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/manifest.q42.yaml",
+      "sha256": "6c8a94d8eb811cc6affd4b1e40c61ad1e38358ed053d8e9fbc479ee6528bbdf6"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.hmc",
+      "sha256": "edb8c122e4629884b0a36db44fa450672355a085326abfed10d8fdcaa56bacb4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.n3",
+      "sha256": "ba65c769368d09853e8df5ded6e615e0ac78f682e82967459a0c5e2c446aec53"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.q42",
+      "sha256": "c885906c0969e0a8fb928260325dd5a2ca479bcc1f9b92d9445a415f9f14b2c8"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/parameter-ledger.json",
+      "sha256": "67749147f304f4486a6ebb219e196845e0e42514f24456937501f954dd02e729"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/partonomy-rules.n3",
+      "sha256": "c430a8848951bf5b887fa0cf485481b3cb5bc307153115a0778bebfaf3af6880"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/placental-stage-teaching-plate.svg",
+      "sha256": "eb35d8b5c4ada3b9c866a77ab0eccc5b722a41376beae6311d8faebe44628829"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "a481ccc2a85b0ab86212153519102dd63862fdccf2eef41e349e6d8ab115a097"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview/index.html",
+      "sha256": "39cf3cacc3e412913b31c5816de694c8044b89a7142f1b59ff03ff3fbc1ae200"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview/review-receipt.json",
+      "sha256": "072315b73f5c3cd6040eddbe15ce4936c9c378bdc8f431b9a3371e33b443d913"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "698647cd6b63cac32ffad1931d8606f13fa964ecc22deca4c48c88b9c43de272"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "debc5e17e3e3962cde918c2c0fd617807ab098697a5ca1eae7a13fc5ca9130f1"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/preview.log",
+      "sha256": "352d20e2cdd1c3cfe258c2901d02054e197fa85ba0e4cae5f5c1f3f2a32eea67"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/produce.log",
+      "sha256": "c34a743f6be389e8eb3fba6f9d9675f2771f5361518025c0c430b77a8acdfd0a"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/reopen.log",
+      "sha256": "c1dc6c99aea565e902d149f7b96be9c7d512dba3379e92fa4e54abca4eca679c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/rights/authorship.n3",
+      "sha256": "c9a82dcd5b02697bf49d7f9fc1ce9db37ecbc9b05b41927a5827faeb00ce300c"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/semantic-parity.json",
+      "sha256": "322a16e43fa05588f8abc5ee35ec58e067265260358281dc7a279c57702368df"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/source.vibe",
+      "sha256": "30e8daca14be6fea8a01b5151cf9ec2273ddca4349c87c15e7e208ccf7f15f56"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-element-cavities.log",
+      "sha256": "8f80b7ee43602348d73d92dd5459a6550de4ae49fe0f20be10dcd17c4e634808"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-element-control.log",
+      "sha256": "bb6636b9a64c8f90982546dd12be28b4b2455d0f30eb07f184f16ee4aec1bc52"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-element-sections.log",
+      "sha256": "ecb24978ba10af26eeaeab1818320383ed4ad72a1979a94fd9567c07251670d0"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-element-stages.log",
+      "sha256": "60a9f8d3805450bd40cb38e1ac474cef4ed0978ff45d73e836d58da19754d0da"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-element-triples.log",
+      "sha256": "5a0775def4164213c1197aaa01a715c6f58d745881992a1f14e8036ff8bccfee"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2-cavities.log",
+      "sha256": "3ec50da33e3bb1cb0699983140fe25c04c6f284d1c20aa278117320d31ea8ae9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2-control.log",
+      "sha256": "9bfe78702d602eae5559b98003c0848cdc7d135ed12b76ffeaa394929773a24e"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2-sections.log",
+      "sha256": "904385f54d4acbbd13339cd260694f99c528774d69e2c026bb51df160268fe95"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2-stages.log",
+      "sha256": "ac1abec74c1efe696a8003ecb613f100937bf97b7967be85398325ebd25e4e63"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/sparql-maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2-triples.log",
+      "sha256": "3d47d4a42a08a63e52275d18fe25dd3c94879999269251ea57484b9d322c7faa"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/species.md",
+      "sha256": "a723565941246b8a3c478d16bf009e7c5a3fca243d998e46c41e56b197a8c160"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/strict/maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2.hmc",
+      "sha256": "edb8c122e4629884b0a36db44fa450672355a085326abfed10d8fdcaa56bacb4"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/uberon-0000305-label.log",
+      "sha256": "0ff7c415d5f9217aa1f0307def5604ace6446ea9b3ddf50c1662342fc22ee4d9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/uberon-0000453-label.log",
+      "sha256": "607be3f1917ba457cf405c77920ba0a7a43a31e2505ccc3d27def1e10a05e177"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/uberon-0001987-label.log",
+      "sha256": "41b89d2ff0d2d23c2b3ae14779cd3a58ad6037b5113c933b89f6f4175603e618"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/uberon-0002331-label.log",
+      "sha256": "3d3580702a8ff58d9a2f34f2ea7954738b90f1bd6a3970c9a64ff64f5fb36226"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/uberon-8600025-label.log",
+      "sha256": "7cc455043e492419da3b83ad4f78c99de1cfbb404393ec8e3514369e4139bdb9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/validate.log",
+      "sha256": "53096226d1517d695f2cffb75b676739ce3ef60fc73c449efa0e79eac5edeec9"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/dev-placental-stages-r2/canonical/verify.log",
+      "sha256": "cf6ae252d773fb21a398fa6b0c39112322213360c1dd3fdc92e73c19fb23345d"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "placenta_umbilical",
+  "tissue_profile": "developmental",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6976,
+      0.5607,
+      0.5524
+    ],
+    "p10_srgb": [
+      0.4784,
+      0.3098,
+      0.3059
+    ],
+    "p90_srgb": [
+      0.8745,
+      0.7725,
+      0.7608
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.2327,
+    "deoxyhemoglobin_fraction": 0.0384,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0708,
+    "melanin_lipofuscin_fraction": 0.1058,
+    "water_collagen_scattering_fraction": 0.4147
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

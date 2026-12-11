@@ -1,0 +1,9 @@
+{
+  "job": "DEV-PLACENTAL-STAGES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:development:placenta:maternal-fetal-chorion-frondosum-amnion-decidua-basalis-and-umbilical-cord-insertion-series-ga08-ga18-ga28-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The native chart compares chorion frondosum, amnion, decidua basalis and cord insertion at GA08, GA18 and GA28.",
+  "openScope": "Term placenta comparison, donor registration and longitudinal clinical calibration remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave67\\dev-placental-stages-r2"
+}
