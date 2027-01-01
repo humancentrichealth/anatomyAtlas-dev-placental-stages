@@ -81,3 +81,13 @@ hero_3d_v2_upgrade:
   chromophore_sidecar: "dist/dev-placental-stages-hero-v2.emf_chromophores.json"
   unified_hmc_v2: "dist/dev-placental-stages-hero-v2.hmc"
   surface_rgba_sections: 0
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:af7caa32ecf4b2a4e2f5cea250bb6bb6fa4a72c19375a4aebba4cde207e845d0"
+  pre_upgrade_sha256: "af7caa32ecf4b2a4e2f5cea250bb6bb6fa4a72c19375a4aebba4cde207e845d0"

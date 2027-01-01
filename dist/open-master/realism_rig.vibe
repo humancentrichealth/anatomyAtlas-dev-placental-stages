@@ -1,0 +1,35 @@
+// Auto-realism scene rig — VibeScript 0.1 (skin_organic, tier H3)
+// Copyright (c) 2026 Timothy Charles Holborn — CC BY-NC-ND 4.0
+module realism_rig;
+
+pure fn techniques_active() -> i64 {
+    return 36;
+}
+
+pure fn sun_elevation_deg() -> f64 {
+    return 35.0000;
+}
+
+pure fn sun_irradiance_w_m2() -> f64 {
+    return 620.0000;
+}
+
+pure fn exposure_ev100_target() -> f64 {
+    return 11.8000;
+}
+
+pure fn volumetric_fog_density() -> f64 {
+    return 0.001200;
+}
+
+pure fn bloom_intensity() -> f64 {
+    return 0.0500;
+}
+
+pure fn harding_flash_guard_hz_max() -> f64 {
+    return 3.0000;
+}
+
+pure fn water_caustics_enabled() -> bool {
+    return false;
+}

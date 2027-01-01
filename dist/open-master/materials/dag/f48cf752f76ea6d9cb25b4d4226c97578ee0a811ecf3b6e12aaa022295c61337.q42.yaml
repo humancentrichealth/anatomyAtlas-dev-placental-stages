@@ -1,0 +1,127 @@
+%YAML 1.2
+---
+'@context':
+  q42: https://qualia.io/ontology/q42#
+  synth: https://qualia.io/ontology/synth#
+  values: https://ns.webcivics.net/values/
+  spc: https://ns.webcivics.net/social-permissive-commons/
+'@id': urn:qualia:material-dag:sha256:f48cf752f76ea6d9cb25b4d4226c97578ee0a811ecf3b6e12aaa022295c61337
+'@type': synth:ProceduralMaterialDagRecipe
+schema: yaml-ld-q42/v2
+license_policy: PC-PAYDOWN-1.0
+maturity_tier: M1
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+recipe:
+  channel_bindings:
+    albedo: albedo_base
+    height: height_out
+    normal: normal_out
+    orm: orm_out
+  nodes:
+  - id: albedo_base
+    inputs:
+    - height_out
+    op: gradient_map
+    params:
+      high_color:
+      - 0.7167999744415283
+      - 0.4927999973297119
+      - 0.40320003032684326
+      - 1.0
+      low_color:
+      - 0.46080002188682556
+      - 0.31679999828338623
+      - 0.25920000672340393
+      - 1.0
+  - id: ao_out
+    inputs:
+    - height_out
+    op: levels
+    params:
+      gamma: 1.0
+      in_high: 1.0
+      in_low: 0.0
+      out_high: 1.0
+      out_low: 0.68
+  - id: ao_rough_tmp
+    inputs:
+    - ao_out
+    - rough_out
+    op: channels_shuffle
+    params:
+      map: r0,r1,0,1
+  - id: cell_detail
+    inputs: []
+    op: noise_voronoi
+    params:
+      scale: 18.0
+  - id: height_mix
+    inputs:
+    - macro_fbm
+    - cell_detail
+    op: blend
+    params:
+      mode: overlay
+      opacity: 0.65
+  - id: height_out
+    inputs:
+    - height_mix
+    op: levels
+    params:
+      gamma: 1.0
+      in_high: 0.85
+      in_low: 0.15
+      out_high: 0.95
+      out_low: 0.05
+  - id: macro_fbm
+    inputs: []
+    op: fbm
+    params:
+      octaves: 5.0
+      persistence: 0.55
+      scale: 8.0
+  - id: metal_out
+    inputs: []
+    op: uniform_color
+    params:
+      color:
+      - 0.0
+      - 0.0
+      - 0.0
+      - 1.0
+  - id: normal_out
+    inputs:
+    - height_out
+    op: normal
+    params:
+      intensity: 1.6
+  - id: orm_out
+    inputs:
+    - ao_rough_tmp
+    - metal_out
+    op: channels_shuffle
+    params:
+      map: r0,g0,r1,1
+  - id: rough_out
+    inputs:
+    - height_out
+    op: levels
+    params:
+      gamma: 1.0
+      in_high: 1.0
+      in_low: 0.0
+      out_high: 0.6
+      out_low: 0.38
+  normal_convention: opengl
+  params: {}
+  schema: qualia.material_dag/v1
+  seed: 3670352961
+  udim_cols: 1
+  udim_rows: 1
